@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="30" viewBox="0 0 1200 30" role="img" aria-label="divider">
+<title>divider</title>
+<style>
+
+.glide { animation: glide 6s ease-in-out infinite; }
+@keyframes glide { 0% { transform: translateX(-220px); } 100% { transform: translateX(1200px); } }
+.pulse { transform-box: fill-box; transform-origin: center; animation: pulse 3s ease-in-out infinite; }
+@keyframes pulse { 50% { transform: scale(1.5) rotate(45deg); opacity: .6; } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+<linearGradient id="base" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="glow" x1="0" x2="1"><stop offset="0" stop-color="#67e8f9" stop-opacity="0"/><stop offset=".5" stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="30"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect x="0" y="14.5" width="1200" height="1" fill="url(#base)"/>
+<rect class="glide" x="0" y="14" width="220" height="2" rx="1" fill="url(#glow)"/>
+</g>
+<path class="pulse" d="M600 7 l2.2 5.8 5.8 2.2 -5.8 2.2 -2.2 5.8 -2.2 -5.8 -5.8 -2.2 5.8 -2.2z" fill="#67e8f9"/>
+</svg>

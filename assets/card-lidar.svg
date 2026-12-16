@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Featured: LiDAR Interactive Touch Wall">
+<title>Featured: LiDAR Interactive Touch Wall</title>
+<style>
+
+.tw { animation: tw 4s ease-in-out infinite; }
+@keyframes tw { 0%,100% { opacity: .9 } 50% { opacity: .2 } }
+
+.rise { opacity: 0; animation: rise .9s cubic-bezier(.22,1,.36,1) forwards; }
+@keyframes rise { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+.flipA { animation: flipA 1.2s steps(1) infinite; }
+.flipB { animation: flipB 1.2s steps(1) infinite; }
+@keyframes flipA { 50% { opacity: 0; } }
+@keyframes flipB { 0% { opacity: 0; } 50% { opacity: 1; } }
+.dec { animation: dec 3s ease-in-out infinite; }
+@keyframes dec { 0%,100% { opacity: .35; } 40%,70% { opacity: 1; } }
+.pkt { stroke-dasharray: 6 200; animation: pkt 3s linear infinite; }
+@keyframes pkt { from { stroke-dashoffset: 206; } to { stroke-dashoffset: 0; } }
+.pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-in-out infinite; }
+@keyframes pulse { 50% { transform: scale(1.18); } }
+.scan { animation: scan 3.2s ease-in-out infinite; }
+@keyframes scan { 0%,100% { transform: translateY(0); } 50% { transform: translateY(104px); } }
+
+.sweep { transform-box: view-box; transform-origin: 1200px 330px; animation: sweep 5s linear infinite; }
+@keyframes sweep { from { transform: rotate(-90deg); } to { transform: rotate(0deg); } }
+.blip { transform-box: fill-box; transform-origin: center; animation: blip 2.2s ease-out infinite; }
+@keyframes blip { from { transform: scale(.6); opacity: .9; } to { transform: scale(2.6); opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs><linearGradient id="cosmic" x1="0%" y1="0" x2="100%" y2="0"><stop offset="0" stop-color="#67e8f9"/><stop offset=".3" stop-color="#60a5fa"/><stop offset=".6" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1a46"/><stop offset=".5" stop-color="#0b0e1f"/><stop offset="1" stop-color="#1c1240"/></linearGradient>
+<radialGradient id="wedge" cx="1200" cy="330" r="420" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#67e8f9" stop-opacity=".42"/><stop offset="1" stop-color="#67e8f9" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect width="1200" height="330" rx="28"/></clipPath></defs>
+<g clip-path="url(#frame)" class="rise">
+<rect width="1200" height="330" fill="url(#bg)"/>
+<circle cx="827.7" cy="209.5" r="0.40" fill="#e9d5ff" opacity="0.34" class="tw" style="animation-duration:3.8s;animation-delay:-1.1s"/>
+<circle cx="614.9" cy="166.7" r="1.07" fill="#c7d2fe" opacity="0.73" class="tw" style="animation-duration:3.0s;animation-delay:-0.0s"/>
+<circle cx="513.8" cy="47.8" r="1.31" fill="#ffffff" opacity="0.87" class="tw" style="animation-duration:4.7s;animation-delay:-4.6s"/>
+<circle cx="1194.4" cy="254.3" r="0.58" fill="#c7d2fe" opacity="0.44" class="tw" style="animation-duration:3.5s;animation-delay:-2.2s"/>
+<circle cx="832.7" cy="214.1" r="0.69" fill="#ffffff" opacity="0.50" class="tw" style="animation-duration:5.3s;animation-delay:-0.1s"/>
+<circle cx="1113.5" cy="149.5" r="0.39" fill="#e9d5ff" opacity="0.33" class="tw" style="animation-duration:4.0s;animation-delay:-1.7s"/>
+<circle cx="798.1" cy="155.1" r="0.39" fill="#bae6fd" opacity="0.33" class="tw" style="animation-duration:4.9s;animation-delay:-0.4s"/>
+<circle cx="1162.5" cy="295.0" r="0.42" fill="#a5f3fc" opacity="0.35" class="tw" style="animation-duration:4.7s;animation-delay:-3.8s"/>
+<circle cx="85.1" cy="184.8" r="1.43" fill="#c7d2fe" opacity="0.94" class="tw" style="animation-duration:4.0s;animation-delay:-1.9s"/>
+<circle cx="1065.1" cy="135.2" r="1.29" fill="#e9d5ff" opacity="0.86" class="tw" style="animation-duration:3.4s;animation-delay:-2.3s"/>
+<circle cx="581.3" cy="87.7" r="0.48" fill="#e9d5ff" opacity="0.38" class="tw" style="animation-duration:5.0s;animation-delay:-0.8s"/>
+<circle cx="84.1" cy="197.8" r="0.37" fill="#c7d2fe" opacity="0.32" class="tw" style="animation-duration:3.9s;animation-delay:-2.9s"/>
+<circle cx="747.1" cy="59.6" r="0.70" fill="#c7d2fe" opacity="0.52" class="tw" style="animation-duration:2.8s;animation-delay:-1.7s"/>
+<circle cx="716.7" cy="101.2" r="0.50" fill="#bae6fd" opacity="0.40" class="tw" style="animation-duration:2.5s;animation-delay:-0.3s"/>
+<circle cx="449.9" cy="225.5" r="1.02" fill="#bae6fd" opacity="0.70" class="tw" style="animation-duration:4.4s;animation-delay:-4.5s"/>
+<circle cx="1186.9" cy="317.3" r="0.55" fill="#e9d5ff" opacity="0.42" class="tw" style="animation-duration:4.1s;animation-delay:-4.4s"/>
+<circle cx="800.3" cy="309.0" r="0.65" fill="#e9d5ff" opacity="0.48" class="tw" style="animation-duration:3.0s;animation-delay:-2.8s"/>
+<circle cx="928.7" cy="159.4" r="1.07" fill="#c7d2fe" opacity="0.73" class="tw" style="animation-duration:5.0s;animation-delay:-0.3s"/>
+<circle cx="41.7" cy="82.0" r="0.84" fill="#bae6fd" opacity="0.59" class="tw" style="animation-duration:3.5s;animation-delay:-4.4s"/>
+<circle cx="895.0" cy="158.1" r="1.41" fill="#a5f3fc" opacity="0.93" class="tw" style="animation-duration:3.0s;animation-delay:-4.8s"/>
+<circle cx="574.9" cy="314.4" r="1.27" fill="#bae6fd" opacity="0.84" class="tw" style="animation-duration:5.2s;animation-delay:-1.8s"/>
+<circle cx="721.6" cy="140.6" r="1.21" fill="#c7d2fe" opacity="0.81" class="tw" style="animation-duration:4.1s;animation-delay:-4.2s"/>
+<circle cx="706.1" cy="46.0" r="0.39" fill="#bae6fd" opacity="0.33" class="tw" style="animation-duration:4.6s;animation-delay:-1.9s"/>
+<circle cx="28.2" cy="195.9" r="1.35" fill="#a5f3fc" opacity="0.89" class="tw" style="animation-duration:4.3s;animation-delay:-4.3s"/>
+<circle cx="819.8" cy="248.0" r="0.56" fill="#bae6fd" opacity="0.43" class="tw" style="animation-duration:4.9s;animation-delay:-0.7s"/>
+<circle cx="112.7" cy="8.4" r="0.38" fill="#ffffff" opacity="0.33" class="tw" style="animation-duration:3.7s;animation-delay:-0.7s"/>
+<circle cx="151.8" cy="177.8" r="0.83" fill="#bae6fd" opacity="0.59" class="tw" style="animation-duration:3.3s;animation-delay:-2.5s"/>
+<circle cx="217.9" cy="283.0" r="0.79" fill="#ffffff" opacity="0.56" class="tw" style="animation-duration:2.9s;animation-delay:-3.7s"/>
+<circle cx="605.9" cy="246.0" r="0.76" fill="#e9d5ff" opacity="0.55" class="tw" style="animation-duration:2.4s;animation-delay:-4.6s"/>
+<circle cx="76.2" cy="252.1" r="0.60" fill="#c7d2fe" opacity="0.46" class="tw" style="animation-duration:2.8s;animation-delay:-3.6s"/>
+<circle cx="726.2" cy="246.1" r="1.37" fill="#c7d2fe" opacity="0.91" class="tw" style="animation-duration:3.0s;animation-delay:-0.8s"/>
+<circle cx="963.7" cy="161.7" r="1.09" fill="#ffffff" opacity="0.74" class="tw" style="animation-duration:4.1s;animation-delay:-2.7s"/>
+<circle cx="881.5" cy="319.1" r="0.65" fill="#a5f3fc" opacity="0.48" class="tw" style="animation-duration:3.2s;animation-delay:-3.5s"/>
+<circle cx="227.5" cy="203.4" r="0.99" fill="#ffffff" opacity="0.68" class="tw" style="animation-duration:3.3s;animation-delay:-1.0s"/>
+<circle cx="1191.9" cy="35.5" r="0.48" fill="#e9d5ff" opacity="0.38" class="tw" style="animation-duration:2.5s;animation-delay:-0.4s"/>
+<circle cx="1136.5" cy="224.4" r="0.65" fill="#a5f3fc" opacity="0.48" class="tw" style="animation-duration:4.5s;animation-delay:-2.4s"/>
+<circle cx="481.8" cy="74.4" r="0.53" fill="#bae6fd" opacity="0.42" class="tw" style="animation-duration:2.4s;animation-delay:-2.2s"/>
+<circle cx="707.3" cy="133.5" r="0.45" fill="#e9d5ff" opacity="0.37" class="tw" style="animation-duration:3.6s;animation-delay:-4.0s"/>
+<circle cx="584.1" cy="208.5" r="0.53" fill="#e9d5ff" opacity="0.41" class="tw" style="animation-duration:5.4s;animation-delay:-0.4s"/>
+<circle cx="447.6" cy="199.5" r="0.40" fill="#a5f3fc" opacity="0.34" class="tw" style="animation-duration:2.9s;animation-delay:-2.2s"/>
+<circle cx="1030.7" cy="230.7" r="0.85" fill="#e9d5ff" opacity="0.60" class="tw" style="animation-duration:4.5s;animation-delay:-1.2s"/>
+<circle cx="737.7" cy="272.2" r="0.53" fill="#ffffff" opacity="0.41" class="tw" style="animation-duration:5.4s;animation-delay:-4.9s"/>
+<circle cx="242.4" cy="289.0" r="0.40" fill="#bae6fd" opacity="0.34" class="tw" style="animation-duration:4.6s;animation-delay:-0.5s"/>
+<circle cx="363.1" cy="311.4" r="0.38" fill="#ffffff" opacity="0.32" class="tw" style="animation-duration:4.6s;animation-delay:-2.3s"/>
+<circle cx="199.7" cy="143.0" r="1.43" fill="#a5f3fc" opacity="0.94" class="tw" style="animation-duration:4.4s;animation-delay:-1.9s"/>
+<circle cx="313.0" cy="313.9" r="0.87" fill="#bae6fd" opacity="0.61" class="tw" style="animation-duration:3.3s;animation-delay:-1.3s"/>
+<circle cx="608.5" cy="78.7" r="1.24" fill="#bae6fd" opacity="0.83" class="tw" style="animation-duration:4.5s;animation-delay:-3.6s"/>
+<circle cx="560.4" cy="144.2" r="1.33" fill="#bae6fd" opacity="0.88" class="tw" style="animation-duration:4.2s;animation-delay:-1.4s"/>
+<circle cx="746.1" cy="32.7" r="0.85" fill="#c7d2fe" opacity="0.60" class="tw" style="animation-duration:5.4s;animation-delay:-1.1s"/>
+<circle cx="1121.7" cy="232.5" r="1.08" fill="#ffffff" opacity="0.73" class="tw" style="animation-duration:2.3s;animation-delay:-2.5s"/>
+<g opacity=".9">
+  <circle cx="1200" cy="330" r="120" fill="none" stroke="rgba(103,232,249,0.12)" stroke-dasharray="3 6"/><circle cx="1200" cy="330" r="220" fill="none" stroke="rgba(103,232,249,0.12)" stroke-dasharray="3 6"/><circle cx="1200" cy="330" r="320" fill="none" stroke="rgba(103,232,249,0.12)" stroke-dasharray="3 6"/>
+  <g class="sweep"><path d="M1200 330 L780 330 A420 420 0 0 1 800 200 Z" fill="url(#wedge)"/><line x1="1200" y1="330" x2="780" y2="330" stroke="#67e8f9" stroke-opacity=".7" stroke-width="1.5"/></g>
+  <circle cx="1036" cy="181" r="6" fill="none" stroke="#67e8f9" stroke-width="1.5" class="blip" style="animation-delay:-0.3s"/><circle cx="1129" cy="111" r="6" fill="none" stroke="#67e8f9" stroke-width="1.5" class="blip" style="animation-delay:-1.0s"/><circle cx="1137" cy="125" r="6" fill="none" stroke="#67e8f9" stroke-width="1.5" class="blip" style="animation-delay:-1.1s"/><circle cx="1072" cy="118" r="6" fill="none" stroke="#67e8f9" stroke-width="1.5" class="blip" style="animation-delay:-0.8s"/><circle cx="1092" cy="196" r="6" fill="none" stroke="#67e8f9" stroke-width="1.5" class="blip" style="animation-delay:-1.5s"/><circle cx="966" cy="155" r="6" fill="none" stroke="#67e8f9" stroke-width="1.5" class="blip" style="animation-delay:-0.2s"/><circle cx="1046" cy="286" r="6" fill="none" stroke="#67e8f9" stroke-width="1.5" class="blip" style="animation-delay:-1.2s"/>
+</g>
+<rect x="40" y="36" width="92" height="24" rx="12" fill="rgba(103,232,249,0.1)" stroke="rgba(103,232,249,0.4)"/>
+<text x="86" y="52" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.5" fill="#67e8f9">FEATURED</text>
+<text x="146" y="52" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.5" fill="#67e8f9">REAL-TIME MULTI-TOUCH WEBGL PLATFORM</text>
+<text x="40" y="100" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="36" letter-spacing="-.5" fill="#fff"><tspan fill="url(#cosmic)">LiDAR</tspan> Interactive Touch Wall</text>
+<text x="40" y="132" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">A spinning laser turns a 4.5-meter projection wall into a giant multi-touch surface.</text><text x="40" y="156" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">A Python pipeline turns raw LiDAR echoes into calibrated touches (OpenCV homography),</text><text x="40" y="180" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">streams them over WebSocket, and the browser renders million-particle GPU simulations.</text>
+<line x1="40" y1="210" x2="790" y2="210" stroke="rgba(255,255,255,0.1)"/>
+<text x="40" y="240" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="24" fill="#fff">4.5 × 2.4 m</text><text x="40" y="260" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748b">touch surface</text><text x="190" y="240" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="24" fill="#fff">~1.5 ms</text><text x="190" y="260" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748b">pipeline → browser</text><text x="340" y="240" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="24" fill="#fff">10–15 Hz</text><text x="340" y="260" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748b">laser scan</text><text x="490" y="240" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="24" fill="#fff">1M</text><text x="490" y="260" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748b">GPU particles</text><text x="640" y="240" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="24" fill="#fff">60 fps</text><text x="640" y="260" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748b">render target</text>
+<g transform="translate(40.0,284.0)"><rect width="58.3" height="24" rx="12.0" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/><text x="29.1" y="16.0" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#94a3b8">Python</text></g>
+<g transform="translate(104.3,284.0)"><rect width="58.3" height="24" rx="12.0" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/><text x="29.1" y="16.0" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#94a3b8">OpenCV</text></g>
+<g transform="translate(168.5,284.0)"><rect width="78.4" height="24" rx="12.0" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/><text x="39.2" y="16.0" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#94a3b8">WebSocket</text></g>
+<g transform="translate(252.9,284.0)"><rect width="51.5" height="24" rx="12.0" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/><text x="25.8" y="16.0" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#94a3b8">React</text></g>
+<g transform="translate(310.5,284.0)"><rect width="85.1" height="24" rx="12.0" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/><text x="42.5" y="16.0" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#94a3b8">TypeScript</text></g>
+<g transform="translate(401.6,284.0)"><rect width="71.7" height="24" rx="12.0" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/><text x="35.8" y="16.0" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#94a3b8">three.js</text></g>
+<g transform="translate(479.2,284.0)"><rect width="44.8" height="24" rx="12.0" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/><text x="22.4" y="16.0" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#94a3b8">GLSL</text></g>
+<text x="1160" y="300" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#67e8f9">View showcase ↗</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="329" rx="28" fill="none" stroke="rgba(255,255,255,0.12)"/>
+</svg>

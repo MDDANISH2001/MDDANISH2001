@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Currently exploring: AI agents &amp; LLM tooling, Security engineering, Linows">
+<title>Currently exploring: AI agents &amp; LLM tooling, Security engineering, Linows</title>
+<style>
+
+.rise { opacity: 0; animation: rise .9s cubic-bezier(.22,1,.36,1) forwards; }
+@keyframes rise { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+.flipA { animation: flipA 1.2s steps(1) infinite; }
+.flipB { animation: flipB 1.2s steps(1) infinite; }
+@keyframes flipA { 50% { opacity: 0; } }
+@keyframes flipB { 0% { opacity: 0; } 50% { opacity: 1; } }
+.dec { animation: dec 3s ease-in-out infinite; }
+@keyframes dec { 0%,100% { opacity: .35; } 40%,70% { opacity: 1; } }
+.pkt { stroke-dasharray: 6 200; animation: pkt 3s linear infinite; }
+@keyframes pkt { from { stroke-dashoffset: 206; } to { stroke-dashoffset: 0; } }
+.pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-in-out infinite; }
+@keyframes pulse { 50% { transform: scale(1.18); } }
+.scan { animation: scan 3.2s ease-in-out infinite; }
+@keyframes scan { 0%,100% { transform: translateY(0); } 50% { transform: translateY(104px); } }
+
+.orb { transform-box: fill-box; transform-origin: center; animation: orb 6s linear infinite; }
+@keyframes orb { to { transform: rotate(360deg); } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g class="rise" style="animation-delay:0.00s"><rect x="0.5" y=".5" width="385.7" height="169" rx="22" fill="#0b0e1f" stroke="rgba(255,255,255,0.1)"/><g transform="translate(50.0,62)"><circle r="20" fill="#67e8f9" fill-opacity=".14"/><circle r="7" fill="#67e8f9"/><g class="orb"><circle r="20" fill="none" stroke="#67e8f9" stroke-opacity=".5" stroke-dasharray="3 5"/><circle cx="20" cy="0" r="3" fill="#67e8f9"/></g></g><text x="28.0" y="118" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="19" fill="#fff">AI agents &amp; LLM tooling</text><text x="28.0" y="143" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">Autonomous workflows that actually ship</text></g><g class="rise" style="animation-delay:0.12s"><rect x="407.2" y=".5" width="385.7" height="169" rx="22" fill="#0b0e1f" stroke="rgba(255,255,255,0.1)"/><g transform="translate(456.7,62)"><circle r="20" fill="#a78bfa" fill-opacity=".14"/><circle r="7" fill="#a78bfa"/><g class="orb"><circle r="20" fill="none" stroke="#a78bfa" stroke-opacity=".5" stroke-dasharray="3 5"/><circle cx="20" cy="0" r="3" fill="#a78bfa"/></g></g><text x="434.7" y="118" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="19" fill="#fff">Security engineering</text><text x="434.7" y="143" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">Threat models, OWASP, API hardening</text></g><g class="rise" style="animation-delay:0.24s"><rect x="813.8" y=".5" width="385.7" height="169" rx="22" fill="#0b0e1f" stroke="rgba(255,255,255,0.1)"/><g transform="translate(863.3,62)"><circle r="20" fill="#f472b6" fill-opacity=".14"/><circle r="7" fill="#f472b6"/><g class="orb"><circle r="20" fill="none" stroke="#f472b6" stroke-opacity=".5" stroke-dasharray="3 5"/><circle cx="20" cy="0" r="3" fill="#f472b6"/></g></g><text x="841.3" y="118" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="19" fill="#fff">Linows</text><text x="841.3" y="143" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">Designing a security-first desktop OS</text></g>
+</svg>
